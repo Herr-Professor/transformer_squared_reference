@@ -1,0 +1,39 @@
+# macOS
+.DS_Store
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+.venv-py314/
+venv/
+
+# Packaging and build outputs
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Test and coverage artifacts
+.coverage
+.coverage.*
+htmlcov/
+
+# Local model and experiment artifacts
+checkpoints/*
+!checkpoints/math_expert_tiny.pt
+!checkpoints/math_expert_tiny_step1.pt
+*.log
+
+# Editors
+*.swp
+*.swo

@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "transformer-squared-reference"
+version = "0.1.0"
+description = "A clean reference implementation of Transformer^2 focused on SVF and two-pass inference."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "accelerate>=1.0.0",
+  "datasets>=3.0.0",
+  "numpy>=1.26.0",
+  "safetensors>=0.4.0",
+  "sentencepiece>=0.2.0",
+  "torch>=2.2.0",
+  "transformers>=4.46.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["transformer_squared*"]
